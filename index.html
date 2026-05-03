@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claim Your Binance Bonus</title>
+    <style>
+        :root {
+            --bg-dark: #121212;
+            --bg-card: #1e1e1e;
+            --text-primary: #e0e0e0;
+            --text-secondary: #b3b3b3;
+            --accent-yellow: #FCD535;
+            --accent-yellow-dark: #f0b90b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: var(--bg-card);
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .headline {
+            font-size: 2.1rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+        
+        .steps {
+            list-style-type: none;
+            counter-reset: step-counter;
+            margin: 30px 0;
+            text-align: left;
+            display: inline-block;
+        }
+
+        .steps li {
+            counter-increment: step-counter;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            position: relative;
+            padding-left: 40px;
+            line-height: 1.5;
+        }
+
+        .steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background-color: var(--accent-yellow);
+            color: var(--bg-dark);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .cta-button {
+            display: block;
+            background-color: var(--accent-yellow);
+            color: #121212;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 15px 40px;
+            border-radius: 8px;
+            margin: 25px 0 35px 0;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            box-shadow: 0 4px 15px rgba(252, 213, 53, 0.2);
+        }
+
+        .cta-button:hover {
+            background-color: var(--accent-yellow-dark);
+            transform: translateY(-2px);
+        }
+
+        .trust-signals {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+        
+        .trust-signals span {
+            display: flex;
+            align-items: center;
+        }
+
+        .trust-signals span::before {
+            content: '✔';
+            color: var(--accent-yellow);
+            margin-right: 8px;
+            font-size: 1.1rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 30px 20px;
+            }
+
+            .headline {
+                font-size: 1.8rem;
+            }
+
+            .cta-button {
+                font-size: 1.3rem;
+                padding: 14px 30px;
+            }
+            
+            .steps {
+                padding: 0;
+            }
+
+            .steps li {
+                font-size: 1rem;
+            }
+
+            .trust-signals {
+                flex-direction: column;
+                gap: 12px;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1 class="headline">Claim Your $100 Binance Welcome Bonus – Limited Time</h1>
+
+        <ol class="steps">
+            <li>Register via the link</li>
+            <li>Complete verification</li>
+            <li>Deposit $50 to unlock the bonus</li>
+        </ol>
+
+        <a href="https://www.binance.com/register?ref=JWH51FFO" class="cta-button">Get $100 Now</a>
+
+        <div class="trust-signals">
+            <span>Trusted by 200M+ users</span>
+            <span>SSL Encrypted</span>
+            <span>Instant Bonus</span>
+        </div>
+    </main>
+</body>
+</html>
